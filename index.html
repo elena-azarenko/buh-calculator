@@ -2,6 +2,68 @@
 <html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Оценка ежемесячной стоимости бухгалтерского обслуживания в Челябинске"><title>Бухгалтерское обслуживание · Челябинск</title>
 <style>
 :root{color-scheme:light;--ink:#172b24;--muted:#4e6258;--line:#d5e0d9;--green:#145b43;--paper:#f0f5f1}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,sans-serif}main{max-width:1180px;margin:auto;padding:40px 24px}header{margin-bottom:26px}header p{margin:0;color:var(--muted)}h1{font-size:clamp(2rem,4vw,3rem);line-height:1.08;letter-spacing:-.04em;margin:8px 0 12px}h2{font-size:1.16rem;margin:0 0 14px}h3{font-size:1rem;margin:16px 0 8px}.layout{display:grid;grid-template-columns:1.48fr 1fr;gap:22px;align-items:start}.card,fieldset,details{margin:0 0 14px;padding:20px;border:1px solid var(--line);border-radius:16px;background:#fff;min-width:0}.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.field{display:grid;gap:6px;align-content:start;font-size:.9rem;font-weight:650}input[type=number],select{width:100%;height:44px;background:white;border:1px solid #aebfb4;border-radius:8px;padding:8px 10px;color:var(--ink);font:inherit}select{appearance:none;padding-right:34px;background:linear-gradient(45deg,transparent 50%,#486456 50%) right 17px center/5px 5px no-repeat,linear-gradient(135deg,#486456 50%,transparent 50%) right 12px center/5px 5px no-repeat}input[type=checkbox]{accent-color:var(--green);width:18px;height:18px;margin:0;flex:none}.check{display:flex;align-items:center;gap:9px;font-size:.92rem}.hint{color:var(--muted);font-size:.875rem;margin:10px 0 0}.estimate{position:sticky;top:18px}.total{background:#123d31;color:white;border:0;padding:24px}.total p{margin:0}.total strong{display:block;font-size:clamp(2rem,4vw,3rem);line-height:1.18;letter-spacing:-.045em;overflow-wrap:anywhere}.total .range{color:#d1ede0;margin-top:8px;font-size:.9rem}.lines{margin:0}.line{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--line);font-size:.9rem}.line dd{margin:0;white-space:nowrap;font-variant-numeric:tabular-nums}.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}button{background:var(--green);color:white;border:1px solid var(--green);border-radius:8px;padding:9px 13px;font:inherit;font-weight:650;cursor:pointer}button.secondary{color:var(--green);background:white}summary{cursor:pointer;font-weight:700}a{color:var(--green)}:focus-visible{outline:3px solid #21876a;outline-offset:3px}.notice{color:#70421e}textarea{width:100%;margin-top:8px;min-height:110px}[hidden]{display:none!important}@media(max-width:780px){main{padding:24px 14px}.layout{grid-template-columns:1fr}.estimate{position:static}}@media(max-width:400px){.row{grid-template-columns:1fr}}
+
+:root {
+  color-scheme: dark;
+  --ink: #f5eee2;
+  --muted: #c3b9ab;
+  --line: #514638;
+  --gold: #ecc987;
+  --gold-light: #ffe3a8;
+  --surface: #22201e;
+  --serif: Georgia, "Times New Roman", serif;
+}
+body {
+  background: radial-gradient(ellipse at 84% 0%, #3b2b1d 0%, transparent 42rem), #161514;
+  font-family: system-ui, sans-serif;
+}
+main { max-width: 1220px; padding-top: 56px; padding-bottom: 48px; }
+header { margin-bottom: 32px; border-bottom: 1px solid var(--line); padding-bottom: 28px; }
+header p:first-child { color: var(--gold); font-size: .875rem; letter-spacing: .035em; }
+h1, h2, .total strong { font-family: var(--serif); font-weight: 400; }
+h1 { font-size: clamp(2.1rem, 5.2vw, 4.3rem); margin: 12px 0; }
+h2 { font-size: 1.45rem; line-height: 1.2; margin-bottom: 18px; }
+.layout { gap: 24px; }
+.card, details { background: var(--surface); border-radius: 12px; padding: 22px; }
+input[type=number], select { color: var(--ink); background-color: #181715; border-color: #655746; }
+select {
+  background-image: linear-gradient(45deg, transparent 50%, var(--gold) 50%), linear-gradient(135deg, var(--gold) 50%, transparent 50%);
+  background-position: right 17px center, right 12px center;
+  background-size: 5px 5px;
+  background-repeat: no-repeat;
+}
+option { background: #22201e; }
+input[type=checkbox] { accent-color: var(--gold); }
+.total {
+  padding: clamp(20px, 3vw, 32px);
+  border: 1px solid #9a7946;
+  background: radial-gradient(ellipse at 90% 0%, #513820 0%, transparent 80%), #25201b;
+  color: var(--ink);
+  box-shadow: 0 16px 36px #100d0b66, inset 0 1px 0 #f6d39533;
+}
+.total > p:first-child { color: var(--gold-light); font-weight: 600; }
+.total strong { color: var(--gold-light); font-size: clamp(2.6rem, 5.8vw, 4.35rem); margin-block: 4px; font-variant-numeric: lining-nums tabular-nums; }
+.total .range { color: #e1ccac; }
+.line dd { color: var(--gold-light); }
+button {
+  background: linear-gradient(120deg, #f3d599, #c99d5d);
+  border-color: #d7b172;
+  color: #20170d;
+}
+button:hover { background: #ffe3a8; }
+button.secondary { color: var(--gold-light); background: transparent; border-color: #806442; }
+button.secondary:hover { background: #3a2c20; }
+summary::marker, a { color: var(--gold); }
+.notice { color: #f0c897; }
+:focus-visible { outline-color: var(--gold-light); }
+@media (max-width: 780px) {
+  main { padding-top: 28px; }
+  header { padding-bottom: 20px; margin-bottom: 18px; }
+  .layout { gap: 0; }
+}
+@media (max-width: 400px) {
+  .card, details { padding: 16px; }
+}
 </style></head>
 <body><main><header><p>Челябинск · Ориентиры по открытым прайсам</p><h1>Калькулятор бухгалтерских услуг</h1><p>Ежемесячное обслуживание ИП и организаций</p></header>
 <div class="layout"><form id="form">
