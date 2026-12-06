@@ -46,15 +46,7 @@ if (typeof document !== 'undefined') {
   const byId = id => document.getElementById(id);
   const form = byId('form');
   const money = new Intl.NumberFormat('ru-RU', { style: 'currency', currency: 'RUB', maximumFractionDigits: 0 });
-  for (const [key, [title, value]] of Object.entries(rates)) {
-    const label = document.createElement('label');
-    label.className = 'field';
-    label.textContent = title;
-    const field = document.createElement('input');
-    Object.assign(field, { id: 'rate-' + key, type: 'number', min: 0, max: title.endsWith('%') ? 1000 : 10000000, step: 1, defaultValue: value });
-    label.append(field);
-    byId('rates').append(label);
-  }
+  const tariff = Object.fromEntries(Object.entries(rates).map(([key, [, value]]) => [key, value]));
 
   const number = id => {
     const field = byId(id);
@@ -91,7 +83,6 @@ if (typeof document !== 'undefined') {
     for (const id of ['operations', 'staff', 'branches']) input[id] = number(id);
     for (const id of ['payroll', 'hr', 'cash', 'foreign', 'marketplaces', 'complex', 'primary']) input[id] = byId(id).checked;
 
-    const tariff = Object.fromEntries(Object.keys(rates).map(key => [key, number('rate-' + key)]));
     const lines = calculate(input, tariff);
     const total = lines.reduce((sum, [, amount]) => sum + amount, 0);
     const range = money.format(Math.round(total * 0.8)) + ' – ' + money.format(Math.round(total * 1.2));
@@ -135,7 +126,6 @@ if (typeof document !== 'undefined') {
     if (field.type === 'number' && field.value !== '') field.value = number(field.id);
     update();
   });
-  form.addEventListener('reset', () => setTimeout(update, 0));
   form.addEventListener('submit', event => event.preventDefault());
   byId('copy').addEventListener('click', async () => {
     const status = byId('copyStatus');

@@ -87,19 +87,8 @@ summary::marker, a { color: var(--gold); }
 <label class="check"><input type="checkbox" id="marketplaces">Продажи через маркетплейсы</label><label class="check"><input type="checkbox" id="complex">Производство, стройка или общепит</label>
 <label class="check"><input type="checkbox" id="primary">Подготовка первичных документов</label>
 </div></section>
-<details><summary>Настроить тарифы</summary><p class="hint">Суммы в рублях. Базы указаны за первые 30 операций и включают обычную бухгалтерскую и налоговую отчётность.</p><div id="rates" class="row" style="margin-top:12px"></div><button class="secondary" type="reset" style="margin-top:14px">Сбросить параметры и тарифы</button></details>
 </form>
 <aside class="estimate" aria-label="Смета"><section class="card total" aria-live="polite"><p>Ориентир в месяц</p><strong id="total"></strong><p id="range" class="range"></p></section>
 <section class="card"><h2>Состав сметы</h2><dl class="lines" id="breakdown"></dl><p id="notice" class="hint notice" hidden></p><div class="actions"><button id="copy" type="button">Скопировать смету</button></div><p class="hint" id="copyStatus" role="status" hidden></p><textarea id="copyFallback" aria-label="Текст сметы" readonly hidden></textarea></section></aside>
 </div>
-<details><summary>Источники цен и методика</summary>
-<p>Базы и доплаты — рабочие тарифы по мотивам открытых прайсов, проверенных 6 декабря 2026 года. Пакеты поставщиков отличаются по составу и способу подсчёта операций. Диапазон в смете составляет ±20% от расчёта и показывает сценарии переговоров.</p>
-<ul>
-<li>«Эгида» публикует от 5 000 ₽ за УСН/патент и от 8 000 ₽ за ОСНО при объёме до 30 операций, включая расчёт зарплаты. <a href="https://www.egida-chel.ru/price/">Прайс «Эгиды»</a></li>
-<li>У «Лиры» тарифы для ООО до 50 операций начинаются с 3 900 ₽ на УСН «Доходы» и с 4 900 ₽ на УСН «Доходы минус расходы» или ОСНО. В тариф входят пять сотрудников. <a href="https://lirabuh.ru/">Прайс «Лиры»</a></li>
-<li>Минимум за первого сотрудника и доплата за валютные операции взяты как ориентиры из местного прайса. <a href="https://buh-uslugi74.ru/price">Прайс «Путь к УСПЕХУ»</a></li>
-<li>Для управленческого учёта использованы опубликованные пакеты от 25 780 ₽ и 46 404 ₽ в месяц с округлением. <a href="https://chel.sotni.ru/autsorsing-upravlencheskogo-ucheta">Прайс «Мойбухгалтер»</a></li>
-</ul>
-<p>Расчёт складывает базу режима, операции сверх 30, патенты, НДС, зарплату, кадры и выбранные услуги. Процентные доплаты считаются от базы и операций сверх лимита. База ОСНО включает обычный учёт НДС. Тарифы АУСН и ЕСХН, доплаты за сложность и цены сверх лимитов — модельные значения, которые можно изменить.</p>
-<p>Калькулятор оценивает работу бухгалтера. Налоговый режим, освобождение от НДС и право на патент определяются по данным клиента. Разовые работы и восстановление учёта оцениваются отдельно. <a href="https://www.nalog.gov.ru/new2026/">ФНС о налогах в 2026 году</a></p>
-</details></main><script src="calculator.js"></script></body></html>
+</main><script src="calculator.js"></script></body></html>
